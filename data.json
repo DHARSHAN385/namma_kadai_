@@ -1,0 +1,386 @@
+{
+  "products": [
+    {
+      "id": "p1",
+      "name": "iPhone 15 Pro Max",
+      "price": 79999,
+      "originalPrice": 89999,
+      "discount": 11,
+      "rating": 4.8,
+      "reviews": 2341,
+      "image": "https://images.unsplash.com/photo-1772986646418-07a258a78871?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=600",
+      "images": [
+        "https://images.unsplash.com/photo-1772986646418-07a258a78871?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=600",
+        "https://images.unsplash.com/photo-1677157561132-4f9e282a1684?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=600",
+        "https://images.unsplash.com/photo-1716234479503-c460b87bdf98?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=600"
+      ],
+      "category": "Electronics",
+      "description": "The most powerful iPhone ever with A17 Pro chip, titanium design, and a 48MP camera system. Experience next-level performance with ProRes video recording and the revolutionary Action Button.",
+      "inStock": true,
+      "tags": ["smartphone", "apple", "flagship", "5G"],
+      "isNew": true,
+      "isTrending": true
+    },
+    {
+      "id": "p2",
+      "name": "Elegant Floral Kurta Set",
+      "price": 1299,
+      "originalPrice": 2499,
+      "discount": 48,
+      "rating": 4.5,
+      "reviews": 876,
+      "image": "https://images.unsplash.com/photo-1600247354058-a55b0f6fb720?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=600",
+      "images": [
+        "https://images.unsplash.com/photo-1600247354058-a55b0f6fb720?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=600",
+        "https://images.unsplash.com/photo-1598099947145-e85739e7ca28?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=600"
+      ],
+      "category": "Fashion",
+      "description": "A beautiful floral kurta set crafted from premium cotton. Features intricate embroidery and a comfortable fit. Perfect for festive occasions and casual outings alike.",
+      "inStock": true,
+      "tags": ["kurta", "ethnic", "cotton", "festive"],
+      "isTrending": true
+    },
+    {
+      "id": "p3",
+      "name": "Sony WH-1000XM5",
+      "price": 24999,
+      "originalPrice": 34999,
+      "discount": 28,
+      "rating": 4.9,
+      "reviews": 4521,
+      "image": "https://images.unsplash.com/photo-1505739718967-6df30ff369c7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=600",
+      "images": [
+        "https://images.unsplash.com/photo-1505739718967-6df30ff369c7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=600",
+        "https://images.unsplash.com/photo-1772683748340-ff2fa5b901b7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=600"
+      ],
+      "category": "Electronics",
+      "description": "Industry-leading noise canceling headphones with 30-hour battery life. Crystal clear calls with 8 microphones. Wear detect auto-play and pause. Multi-device connectivity.",
+      "inStock": true,
+      "tags": ["headphones", "sony", "noise-canceling", "wireless"],
+      "isTrending": true
+    },
+    {
+      "id": "p4",
+      "name": "Nike Air Max 270",
+      "price": 7499,
+      "originalPrice": 9999,
+      "discount": 25,
+      "rating": 4.6,
+      "reviews": 1243,
+      "image": "https://images.unsplash.com/photo-1739132268718-53d64165d29a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=600",
+      "images": [
+        "https://images.unsplash.com/photo-1739132268718-53d64165d29a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=600"
+      ],
+      "category": "Footwear",
+      "description": "Nike's biggest Air unit yet delivers unbelievable cushioning and style. The sleek upper with mesh material provides breathability and a comfortable fit for all-day wear.",
+      "inStock": true,
+      "tags": ["nike", "sneakers", "running", "casual"],
+      "isNew": true
+    },
+    {
+      "id": "p5",
+      "name": "Apple Watch Series 9",
+      "price": 41999,
+      "originalPrice": 45999,
+      "discount": 8,
+      "rating": 4.7,
+      "reviews": 987,
+      "image": "https://images.unsplash.com/photo-1716234479503-c460b87bdf98?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=600",
+      "images": [
+        "https://images.unsplash.com/photo-1716234479503-c460b87bdf98?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=600"
+      ],
+      "category": "Wearables",
+      "description": "Advanced health features including blood oxygen monitoring, ECG app, and temperature sensing. The brightest Apple Watch display ever with S9 chip for double tap gesture.",
+      "inStock": true,
+      "tags": ["apple", "smartwatch", "fitness", "health"],
+      "isNew": true,
+      "isTrending": true
+    },
+    {
+      "id": "p6",
+      "name": "MacBook Pro M3 14\"",
+      "price": 159999,
+      "originalPrice": 179999,
+      "discount": 11,
+      "rating": 4.9,
+      "reviews": 567,
+      "image": "https://images.unsplash.com/photo-1677157561132-4f9e282a1684?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=600",
+      "images": [
+        "https://images.unsplash.com/photo-1677157561132-4f9e282a1684?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=600"
+      ],
+      "category": "Electronics",
+      "description": "The M3 chip brings hardware-accelerated ray tracing, mesh shading, and MetalFX Upscaling. With up to 22 hours of battery life and a stunning Liquid Retina XDR display.",
+      "inStock": true,
+      "tags": ["macbook", "apple", "laptop", "M3"],
+      "isTrending": true
+    },
+    {
+      "id": "p7",
+      "name": "Premium Perfume Collection",
+      "price": 8999,
+      "originalPrice": 12999,
+      "discount": 30,
+      "rating": 4.7,
+      "reviews": 2156,
+      "image": "https://images.unsplash.com/photo-1775210727378-7b0e9a50b660?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=600",
+      "images": [
+        "https://images.unsplash.com/photo-1775210727378-7b0e9a50b660?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=600"
+      ],
+      "category": "Beauty",
+      "description": "A luxurious fragrance that captures the essence of sophistication. Notes of bergamot, jasmine, and sandalwood create an unforgettable scent profile for any occasion.",
+      "inStock": true,
+      "tags": ["perfume", "fragrance", "luxury", "gift"]
+    },
+    {
+      "id": "p8",
+      "name": "Ray-Ban Classic Aviators",
+      "price": 5999,
+      "originalPrice": 8999,
+      "discount": 33,
+      "rating": 4.5,
+      "reviews": 1432,
+      "image": "https://images.unsplash.com/photo-1766928102358-86e329eef03b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=600",
+      "images": [
+        "https://images.unsplash.com/photo-1766928102358-86e329eef03b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=600"
+      ],
+      "category": "Accessories",
+      "description": "The iconic Ray-Ban Aviator sunglasses with polarized UV protection lenses. Timeless design with a comfortable lightweight frame. Perfect for everyday use.",
+      "inStock": true,
+      "tags": ["ray-ban", "sunglasses", "polarized", "UV protection"],
+      "isTrending": true
+    },
+    {
+      "id": "p9",
+      "name": "JBL Charge 5 Speaker",
+      "price": 11999,
+      "originalPrice": 16999,
+      "discount": 29,
+      "rating": 4.6,
+      "reviews": 3421,
+      "image": "https://images.unsplash.com/photo-1772683748340-ff2fa5b901b7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=600",
+      "images": [
+        "https://images.unsplash.com/photo-1772683748340-ff2fa5b901b7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=600"
+      ],
+      "category": "Electronics",
+      "description": "Powerful portable speaker with 20 hours of playtime and IP67 waterproof rating. Built-in power bank to charge your devices. PartyBoost to pair multiple speakers.",
+      "inStock": true,
+      "tags": ["jbl", "speaker", "bluetooth", "waterproof"]
+    },
+    {
+      "id": "p10",
+      "name": "PS5 DualSense Controller",
+      "price": 5999,
+      "originalPrice": 6999,
+      "discount": 14,
+      "rating": 4.8,
+      "reviews": 8765,
+      "image": "https://images.unsplash.com/photo-1570626450053-adb4c2fcb62e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=600",
+      "images": [
+        "https://images.unsplash.com/photo-1570626450053-adb4c2fcb62e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=600"
+      ],
+      "category": "Gaming",
+      "description": "Experience the next generation of gaming with haptic feedback and adaptive triggers. Built-in microphone and headphone jack for seamless communication.",
+      "inStock": true,
+      "tags": ["ps5", "controller", "gaming", "sony"],
+      "isTrending": true
+    },
+    {
+      "id": "p11",
+      "name": "Premium Leather Handbag",
+      "price": 12999,
+      "originalPrice": 18999,
+      "discount": 31,
+      "rating": 4.7,
+      "reviews": 654,
+      "image": "https://images.unsplash.com/photo-1598099947145-e85739e7ca28?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=600",
+      "images": [
+        "https://images.unsplash.com/photo-1598099947145-e85739e7ca28?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=600"
+      ],
+      "category": "Accessories",
+      "description": "Handcrafted from genuine leather with meticulous attention to detail. Spacious interior with multiple compartments. Adjustable strap for versatile carrying options.",
+      "inStock": false,
+      "tags": ["handbag", "leather", "luxury", "fashion"],
+      "isNew": true
+    },
+    {
+      "id": "p12",
+      "name": "Wireless Gaming Headset",
+      "price": 8499,
+      "originalPrice": 11999,
+      "discount": 29,
+      "rating": 4.4,
+      "reviews": 2109,
+      "image": "https://images.unsplash.com/photo-1505739718967-6df30ff369c7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=600",
+      "images": [
+        "https://images.unsplash.com/photo-1505739718967-6df30ff369c7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=600"
+      ],
+      "category": "Gaming",
+      "description": "7.1 surround sound wireless gaming headset with 20-hour battery life. Retractable noise-canceling microphone. Compatible with PS5, Xbox, and PC.",
+      "inStock": true,
+      "tags": ["gaming", "headset", "wireless", "surround sound"]
+    }
+  ],
+  "categories": [
+    {
+      "id": "cat1",
+      "name": "Electronics",
+      "icon": "⚡",
+      "productCount": 4,
+      "image": "https://images.unsplash.com/photo-1772986646418-07a258a78871?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=400"
+    },
+    {
+      "id": "cat2",
+      "name": "Fashion",
+      "icon": "👗",
+      "productCount": 1,
+      "image": "https://images.unsplash.com/photo-1600247354058-a55b0f6fb720?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=400"
+    },
+    {
+      "id": "cat3",
+      "name": "Footwear",
+      "icon": "👟",
+      "productCount": 1,
+      "image": "https://images.unsplash.com/photo-1739132268718-53d64165d29a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=400"
+    },
+    {
+      "id": "cat4",
+      "name": "Wearables",
+      "icon": "⌚",
+      "productCount": 1,
+      "image": "https://images.unsplash.com/photo-1716234479503-c460b87bdf98?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=400"
+    },
+    {
+      "id": "cat5",
+      "name": "Beauty",
+      "icon": "✨",
+      "productCount": 1,
+      "image": "https://images.unsplash.com/photo-1775210727378-7b0e9a50b660?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=400"
+    },
+    {
+      "id": "cat6",
+      "name": "Accessories",
+      "icon": "👜",
+      "productCount": 2,
+      "image": "https://images.unsplash.com/photo-1766928102358-86e329eef03b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=400"
+    },
+    {
+      "id": "cat7",
+      "name": "Gaming",
+      "icon": "🎮",
+      "productCount": 2,
+      "image": "https://images.unsplash.com/photo-1570626450053-adb4c2fcb62e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=400"
+    }
+  ],
+  "banners": [
+    {
+      "id": "b1",
+      "title": "Mega Sale is LIVE!",
+      "subtitle": "Up to 70% Off on Top Brands",
+      "tag": "Limited Time",
+      "gradient": "purple-blue",
+      "image": "https://images.unsplash.com/photo-1607083207685-aaf05f2c908c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=800"
+    },
+    {
+      "id": "b2",
+      "title": "New Electronics Arrivals",
+      "subtitle": "Latest Gadgets at Best Prices",
+      "tag": "Just Dropped",
+      "gradient": "orange-pink",
+      "image": "https://images.unsplash.com/photo-1772986646418-07a258a78871?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=800"
+    },
+    {
+      "id": "b3",
+      "title": "Fashion Forward",
+      "subtitle": "Discover Your Style This Season",
+      "tag": "Trending Now",
+      "gradient": "teal-emerald",
+      "image": "https://images.unsplash.com/photo-1600247354058-a55b0f6fb720?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=800"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "r1",
+      "productId": "p1",
+      "username": "Priya S.",
+      "rating": 5,
+      "comment": "Absolutely love this phone! The camera quality is exceptional and the battery lasts all day.",
+      "date": "2024-12-15"
+    },
+    {
+      "id": "r2",
+      "productId": "p1",
+      "username": "Rahul M.",
+      "rating": 5,
+      "comment": "Best smartphone I have ever owned. The titanium build feels premium.",
+      "date": "2024-12-10"
+    },
+    {
+      "id": "r3",
+      "productId": "p1",
+      "username": "Anita K.",
+      "rating": 4,
+      "comment": "Great phone but a bit expensive. Performance is top-notch.",
+      "date": "2024-12-05"
+    },
+    {
+      "id": "r4",
+      "productId": "p3",
+      "username": "Dev P.",
+      "rating": 5,
+      "comment": "The noise cancellation is incredible. Perfect for work from home!",
+      "date": "2024-12-12"
+    },
+    {
+      "id": "r5",
+      "productId": "p3",
+      "username": "Meena R.",
+      "rating": 5,
+      "comment": "Crystal clear audio, super comfortable to wear for hours.",
+      "date": "2024-12-08"
+    }
+  ],
+  "initialNotifications": [
+    {
+      "id": "n1",
+      "title": "🎉 Flash Sale Started!",
+      "message": "Up to 70% off on Electronics. Limited time offer!",
+      "time": "2 mins ago",
+      "read": false,
+      "type": "offer"
+    },
+    {
+      "id": "n2",
+      "title": "📦 Order Dispatched",
+      "message": "Your order #NK1001 has been shipped and is on its way!",
+      "time": "1 hour ago",
+      "read": false,
+      "type": "order",
+      "orderId": "NK1001"
+    },
+    {
+      "id": "n3",
+      "title": "✅ Order Delivered",
+      "message": "Your order #NK1000 has been successfully delivered.",
+      "time": "2 hours ago",
+      "read": true,
+      "type": "order",
+      "orderId": "NK1000"
+    },
+    {
+      "id": "n4",
+      "title": "💜 New Arrivals",
+      "message": "Check out the latest Fashion collection just added for you!",
+      "time": "5 hours ago",
+      "read": true,
+      "type": "offer"
+    },
+    {
+      "id": "n5",
+      "title": "🔒 Login Successful",
+      "message": "You have successfully logged into your account.",
+      "time": "1 day ago",
+      "read": true,
+      "type": "system"
+    }
+  ]
+}

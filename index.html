@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Namma Kada Ithu - Premium E-Commerce</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="light-theme">
+
+  <!-- Navigation Bar -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <button class="back-btn" id="backBtn" style="display: none;">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M19 12H5M12 19l-7-7 7-7"/>
+        </svg>
+      </button>
+
+      <div class="nav-brand">
+        <span class="brand-text">Namma Kada Ithu</span>
+      </div>
+<div class="nav-search" id="navSearch">
+  <svg class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+    <circle cx="11" cy="11" r="8"/>
+    <path d="m21 21-4.35-4.35"/>
+  </svg>
+
+  <input type="text" id="navSearchInput" placeholder="Search products, brands..." />
+
+  <!-- ✅ Suggestions box (NEW) -->
+  <div id="searchSuggestions" class="search-suggestions"></div>
+</div>
+
+      <div class="nav-actions">
+        <button class="nav-icon-btn" id="searchToggle">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/>
+          </svg>
+        </button>
+
+        <button class="nav-icon-btn" id="themeToggle">
+          <svg class="sun-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="5"/><path d="M12 1v2m0 18v2M4.22 4.22l1.42 1.42m12.72 12.72 1.42 1.42M1 12h2m18 0h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/>
+          </svg>
+          <svg class="moon-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+        </button>
+
+        <button class="nav-icon-btn notification-btn" data-route="notifications">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/>
+            <path d="M13.73 21a2 2 0 0 1-3.46 0"/>
+          </svg>
+          <span class="notification-badge" id="notificationBadge" style="display: none;">0</span>
+        </button>
+
+        <button class="nav-icon-btn cart-btn" data-route="cart">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/>
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+          </svg>
+          <span class="cart-badge" id="cartBadge" style="display: none;">0</span>
+        </button>
+
+        <div class="user-menu">
+          <button class="user-avatar" id="userAvatar">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+              <circle cx="12" cy="7" r="4"/>
+            </svg>
+          </button>
+          <div class="user-dropdown" id="userDropdown">
+            <div class="dropdown-user-info" id="userInfo">
+              <span class="guest-text">Guest User</span>
+            </div>
+            <div class="dropdown-divider"></div>
+            <button class="dropdown-item" data-route="orders">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+              </svg>
+              My Orders
+            </button>
+            <button class="dropdown-item" data-route="favourites">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+              </svg>
+              Favourites
+            </button>
+            <button class="dropdown-item" data-route="recently-viewed">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>
+              </svg>
+              Recently Viewed
+            </button>
+            <button class="dropdown-item" id="adminLink" style="display: none;">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/>
+                <circle cx="12" cy="12" r="3"/>
+              </svg>
+              Admin Panel
+            </button>
+            <div class="dropdown-divider"></div>
+            <button class="dropdown-item" id="logoutBtn">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/>
+                <polyline points="16 17 21 12 16 7"/>
+                <line x1="21" y1="12" x2="9" y2="12"/>
+              </svg>
+              <span id="authText">Login</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="mobile-search" id="mobileSearch">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/>
+      </svg>
+      <input type="text" id="mobileSearchInput" placeholder="Search products, brands..." />
+    </div>
+  </nav>
+
+  <!-- Bottom Navigation (Mobile) -->
+  <div class="bottom-nav" id="bottomNav">
+    <button class="bottom-nav-item active" data-route="home">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/>
+      </svg>
+      <span>Home</span>
+    </button>
+    <button class="bottom-nav-item" data-route="categories">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/>
+        <rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/>
+      </svg>
+      <span>Categories</span>
+    </button>
+    <button class="bottom-nav-item" data-route="favourites">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+      </svg>
+      <span>Favourites</span>
+    </button>
+    <button class="bottom-nav-item" data-route="cart">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/>
+        <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+      </svg>
+      <span>Cart</span>
+      <span class="badge" id="bottomCartBadge" style="display: none;">0</span>
+    </button>
+  </div>
+
+  <!-- Main Content -->
+  <main class="main-content" id="mainContent">
+
+    <!-- Home Page -->
+    <div class="page active" id="page-home">
+      <div id="homeContent"></div>
+    </div>
+
+    <!-- Category Page -->
+    <div class="page" id="page-categories">
+      <div class="page-container">
+        <div class="page-header">
+          <h1>Categories</h1>
+          <p>Browse by category</p>
+        </div>
+        <div id="categoriesContent"></div>
+      </div>
+    </div>
+    <!-- Search Results Page -->
+<div class="page" id="page-search">
+  <div class="page-container">
+    <div class="page-header">
+      <h1>Search Results</h1>
+      <p id="searchResultText"></p>
+    </div>
+
+    <div id="searchResults"></div>
+  </div>
+</div>
+    <!-- Product Detail Page -->
+    <div class="page" id="page-product">
+      <div id="productDetailContent"></div>
+    </div>
+
+    <!-- Cart Page -->
+    <div class="page" id="page-cart">
+      <div class="page-container">
+        <div class="page-header">
+          <h1>Shopping Cart</h1>
+          <p id="cartItemCount">0 items</p>
+        </div>
+        <div id="cartContent"></div>
+      </div>
+    </div>
+
+    <!-- Checkout Page -->
+    <div class="page" id="page-checkout">
+      <div class="page-container">
+        <div class="page-header">
+          <h1>Checkout</h1>
+          <p>Complete your purchase</p>
+        </div>
+        <div id="checkoutContent"></div>
+      </div>
+    </div>
+
+    <!-- Favourites Page -->
+    <div class="page" id="page-favourites">
+      <div class="page-container">
+        <div class="page-header">
+          <h1>My Favourites</h1>
+          <p id="favouritesCount">0 items</p>
+        </div>
+        <div id="favouritesContent"></div>
+      </div>
+    </div>
+
+    <!-- Orders Page -->
+    <div class="page" id="page-orders">
+      <div class="page-container">
+        <div class="page-header">
+          <h1>My Orders</h1>
+          <p id="ordersCount">0 orders</p>
+        </div>
+        <div id="ordersContent"></div>
+      </div>
+    </div>
+
+    <!-- Recently Viewed Page -->
+    <div class="page" id="page-recently-viewed">
+      <div class="page-container">
+        <div class="page-header">
+          <h1>Recently Viewed</h1>
+          <p id="recentlyViewedCount">0 products</p>
+        </div>
+        <div id="recentlyViewedContent"></div>
+      </div>
+    </div>
+
+    <!-- Notifications Page -->
+    <div class="page" id="page-notifications">
+      <div class="page-container">
+        <div class="page-header">
+          <div class="header-with-action">
+            <div>
+              <h1>Notifications</h1>
+              <p id="notificationsCount">0 notifications</p>
+            </div>
+            <button class="btn-text" id="markAllReadBtn">Mark all as read</button>
+          </div>
+        </div>
+        <div id="notificationsContent"></div>
+      </div>
+    </div>
+
+    <!-- Login Page -->
+    <div class="page" id="page-login">
+      <div class="login-container">
+        <div class="login-card">
+          <div class="login-header">
+            <h1>Welcome Back!</h1>
+            <p>Login or create an account to continue</p>
+          </div>
+
+          <div class="login-tabs">
+            <button class="login-tab active" data-tab="login">Login</button>
+            <button class="login-tab" data-tab="signup">Sign Up</button>
+            <button class="login-tab" data-tab="forgot">Forgot Password</button>
+          </div>
+
+          <div class="login-form-container">
+            <!-- Customer Login Form -->
+            <form class="login-form active" id="loginForm">
+              <div class="form-group">
+                <label>Email</label>
+                <input type="text" id="loginEmail" placeholder="Enter your Email" required />
+              </div>
+              <div class="form-group">
+                <label>Password</label>
+                <input type="password" id="loginPassword" placeholder="Enter your password" required />
+              </div>
+              <button type="submit" class="btn-primary btn-block">Login</button>
+              <div style="margin-top: 1.5rem; border-top: 1px solid var(--border-color); padding-top: 1rem;">
+                <div style="text-align: center; font-size: 0.75rem; color: var(--text-tertiary); margin-bottom: 1rem;">Or continue with</div>
+                <div style="display: flex; gap: 0.75rem;">
+                  <button type="button" class="btn-google" style="flex: 1; padding: 0.75rem; display: flex; align-items: center; justify-content: center;" onclick="handleSocialLogin('google')">
+                    <span style="font-size: 1rem;">G</span>
+                    <span class="btn-social-label">Continue with Google</span>
+                  </button>
+                  <button type="button" class="btn-facebook" style="flex: 1; padding: 0.75rem; display: flex; align-items: center; justify-content: center;" onclick="handleSocialLogin('facebook')">
+                    <span style="font-size: 1rem;">f</span>
+                    <span class="btn-social-label">Continue with Facebook</span>
+                  </button>
+                </div>
+              </div>
+            </form>
+
+            <!-- Signup Form -->
+            <form class="login-form" id="signupForm">
+              <div class="form-group">
+                <label>Full Name</label>
+                <input type="text" id="signupName" placeholder="Enter your full name" required />
+              </div>
+              <div class="form-group">
+                <label>Email</label>
+                <input type="email" id="signupEmail" placeholder="Enter your email" required />
+              </div>
+              <div class="form-group">
+                <label>Password</label>
+                <input type="password" id="signupPassword" placeholder="Choose a password (min 6 chars)" required />
+              </div>
+              <button type="submit" class="btn-primary btn-block">Create Account</button>
+            </form>
+
+            <!-- Forgot Password Form -->
+            <form class="login-form" id="forgotForm">
+              <div class="form-group">
+                <label>Registered Email</label>
+                <input type="email" id="forgotEmail" placeholder="Enter your registered email" required />
+              </div>
+              <button type="submit" class="btn-primary btn-block">Send Verification Code</button>
+              <div id="verificationSection" style="display: none; margin-top: 1.5rem; padding-top: 1.5rem; border-top: 1px solid var(--border-color);">
+                <div class="form-group">
+                  <label>Verification Code</label>
+                  <input type="text" id="verificationCode" placeholder="Enter 6-digit code sent to email" required />
+                </div>
+                <div class="form-group">
+                  <label>New Password</label>
+                  <input type="password" id="newPassword" placeholder="Enter new password (min 6 chars)" required />
+                </div>
+                <button type="button" class="btn-primary btn-block" onclick="handleResetPassword()">Reset Password</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Admin Page -->
+    <div class="page" id="page-admin">
+      <div class="page-container">
+        <div class="page-header">
+          <h1>Admin Panel</h1>
+          <p>Manage products, categories, and orders</p>
+        </div>
+        <div id="adminContent"></div>
+      </div>
+    </div>
+
+<div class="page" id="page-category-products">
+  <div class="page-container">
+    <h1 id="categoryTitle"></h1>
+    <div id="categoryProducts"></div>
+  </div>
+</div>
+  </main>
+
+  <!-- Toast Container -->
+  <div class="toast-container" id="toastContainer"></div>
+
+  <!-- Modal for Product Form -->
+  <div class="modal" id="productModal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h2 id="modalTitle">Add New Product</h2>
+        <button class="modal-close" id="modalClose">&times;</button>
+      </div>
+      <form id="productForm">
+        <div class="form-grid">
+          <div class="form-group">
+            <label>Product Name</label>
+            <input type="text" id="productName" required />
+          </div>
+          <div class="form-group">
+            <label>Category</label>
+            <select id="productCategory" required>
+              <option value="Electronics">Electronics</option>
+              <option value="Fashion">Fashion</option>
+              <option value="Footwear">Footwear</option>
+              <option value="Wearables">Wearables</option>
+              <option value="Beauty">Beauty</option>
+              <option value="Accessories">Accessories</option>
+              <option value="Gaming">Gaming</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Price (₹)</label>
+            <input type="number" id="productPrice" required />
+          </div>
+          <div class="form-group">
+            <label>Original Price (₹)</label>
+            <input type="number" id="productOriginalPrice" required />
+          </div>
+          <div class="form-group">
+            <label>Product Images</label>
+            <input
+            type="file"
+            id="productImages"
+            multiple
+            accept="image/*"
+            />
+            <small style="color: var(--text-tertiary); font-size: 0.75rem;">Select multiple images (first image will be the main product image)</small>
+            <div id="currentImages" style="display: none; margin-top: 0.5rem;">
+              <small style="color: var(--text-secondary); font-size: 0.75rem;">Current images:</small>
+              <div id="currentImagesList" style="display: flex; gap: 0.5rem; margin-top: 0.25rem; flex-wrap: wrap;"></div>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Stock Status</label>
+            <select id="productStock" required>
+              <option value="true">In Stock</option>
+              <option value="false">Out of Stock</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Description</label>
+          <textarea id="productDescription" rows="3" required></textarea>
+        </div>
+        <div class="form-group">
+          <label>Tags (comma separated)</label>
+          <input type="text" id="productTags" placeholder="e.g., smartphone, apple, 5G" />
+        </div>
+        <div class="modal-actions">
+          <button type="button" class="btn-secondary" id="cancelProductBtn">Cancel</button>
+          <button type="submit" class="btn-primary" id="saveProductBtn">Save Product</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div class="modal" id="categoryModal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h2 id="categoryModalTitle">Add New Category</h2>
+        <button class="modal-close" onclick="closeCategoryModal()">&times;</button>
+      </div>
+      <form id="categoryForm" onsubmit="handleCategoryFormSubmit(event)">
+        <div class="form-group">
+          <label>Category Name</label>
+          <input type="text" id="categoryName" required />
+        </div>
+        <div class="form-group">
+          <label>Category Icon</label>
+          <input type="text" id="categoryIcon" placeholder="e.g. 🎮" />
+        </div>
+        <div class="form-group">
+          <label>Category Image</label>
+          <input type="file" id="categoryImageFile" accept="image/*" />
+        </div>
+        <div class="modal-actions">
+          <button type="button" class="btn-secondary" onclick="closeCategoryModal()">Cancel</button>
+          <button type="submit" class="btn-primary">Save Category</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
